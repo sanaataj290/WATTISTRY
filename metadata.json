@@ -1,0 +1,6 @@
+{
+  "name": "Wattistry",
+  "description": "A smarter way to power your home — AI-powered home energy intelligence and TNPDCL bill optimization for Indian households.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
